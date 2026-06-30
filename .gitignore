@@ -1,0 +1,16 @@
+node_modules/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+.DS_Store
+*.log
+qa-vitepress/
+qa-vitepress-media/
+/*.md
+/STYLE_SPEC.md
+/NOTICE.md
+/LICENSE.upstream
+/docs/vi/projects/
+/docs/vi/resources/
+/docs/vi/skills/
+/docs/vi/lectures/
+* 2.md

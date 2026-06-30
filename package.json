@@ -1,0 +1,27 @@
+{
+  "name": "quy-trinh-level4-camera-ai-sdk-t32-t33",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Cổng tài liệu R&D để làm chủ SDK Camera AI T32/T33 từ SDK ban đầu đến firmware thương mại.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vitepress dev docs --host 127.0.0.1",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs --host 127.0.0.1",
+    "docs:dev": "vitepress dev docs --host 127.0.0.1",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs --host 127.0.0.1"
+  },
+  "devDependencies": {
+    "debug": "^4.4.3",
+    "mermaid": "^11.14.0",
+    "playwright": "^1.59.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitepress": "^1.6.4",
+    "vitepress-plugin-mermaid": "^2.0.17"
+  },
+  "dependencies": {
+    "github-slugger": "^2.0.0"
+  }
+}
